@@ -5,9 +5,9 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import kotlinx.serialization.Serializable
 
-fun NavGraphBuilder.homeScreen() {
+fun NavGraphBuilder.homeScreen(navigateToDetails: (movieId: Int) -> Unit) {
     composable<Home> {
-        HomeScreen()
+        HomeScreen(navigateToDetails = navigateToDetails)
     }
 }
 

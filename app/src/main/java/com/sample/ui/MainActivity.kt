@@ -29,7 +29,7 @@ class MainActivity : ComponentActivity() {
                 ) {
                     loginScreen(redirect = navController::navigateToHome)
 
-                    homeScreen()
+                    homeScreen(navigateToDetails = {})
                 }
             }
         }
